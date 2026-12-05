@@ -1,0 +1,7 @@
+﻿.env
+serviceAccount.json
+functions/serviceAccount.json
+node_modules/
+/functions/lib/
+.expo/
+*-debug.log
